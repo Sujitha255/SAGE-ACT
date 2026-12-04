@@ -13,8 +13,8 @@
 SAGE-ACT is an end-to-end AI/ML system that uses Generative AI (**Stable Diffusion v1.5**) to synthesise human action frames, filters low-quality outputs through automated quality checks, trains an action recognition model (**MobileNetV2**), and evaluates whether synthetic data boosts recognition performance when combined with limited real-world data.
 
 ### 📄 Documentation & Deliverables
-- 📘 **[Project Report (DOCX)](SAGE-ACT_Project_Report.docx)**
-- 📊 **[Presentation Slides (PPTX)](SAGE-ACT_Presentation.pptx)**
+- 📘 **[Project Report (PDF)](SAGE-ACT_Project_Report.pdf)** | [DOCX](SAGE-ACT_Project_Report.docx)
+- 📊 **[Presentation Slides (PDF)](SAGE-ACT_Presentation.pdf)** | [PPTX](SAGE-ACT_Presentation.pptx)
 - 📓 **[Colab GPU Generation Notebook](notebooks/generation_demo.ipynb)**
 
 ---
