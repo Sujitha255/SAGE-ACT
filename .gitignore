@@ -1,0 +1,70 @@
+# ============================================================
+# SAGE-ACT .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# --- Virtual Environments ---
+venv/
+env/
+.env/
+.venv/
+
+# --- Data (large files, do NOT commit) ---
+data/synthetic/**/!.gitkeep
+data/real/**/!.gitkeep
+data/processed/**/!.gitkeep
+data/rejected/**/!.gitkeep
+data/metadata/
+# Keep the folder structure but not actual images
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.mp4
+
+# --- Model Checkpoints (can be large) ---
+models/checkpoints/*.pth
+models/checkpoints/*.pt
+models/checkpoints/*.bin
+
+# --- Hugging Face / Diffusers cache ---
+.cache/
+*.safetensors
+
+# --- Outputs ---
+outputs/videos/*.mp4
+outputs/videos/*.avi
+outputs/results/*.json
+outputs/results/*.csv
+
+# --- Environment files ---
+.env
+*.env
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Streamlit ---
+.streamlit/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoint
+
+# --- Logs ---
+*.log
+logs/
+
